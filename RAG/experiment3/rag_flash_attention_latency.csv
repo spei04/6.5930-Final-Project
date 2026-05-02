@@ -1,0 +1,11 @@
+Mapping,Stage,LPDDR4_ms,LPDDR5X_ms,LPDDR6_ms
+unfused,MIPS search,0.0346,0.0115,0.0077
+unfused,HDD retrieval,36.4353,31.5201,30.7009
+unfused,Prefill,136.6426,82.9371,82.9371
+unfused,Decode KV-cache,2774.6560,924.8854,616.5902
+unfused,TOTAL,2947.7685,1039.3541,730.2359
+fused,MIPS search,0.0346,0.0115,0.0077
+fused,HDD retrieval,36.4353,31.5201,30.7009
+fused,Prefill,41.3794,41.3794,41.3794
+fused,Decode KV-cache,1366.0160,455.3386,303.5591
+fused,TOTAL,1443.8654,528.2497,375.6471

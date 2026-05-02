@@ -1,0 +1,21 @@
+Pipeline,Stage,LPDDR4_ms,LPDDR5X_ms,LPDDR6_ms
+Sequential,MIPS search,0.0346,0.0115,0.0077
+Sequential,HDD retrieval,36.4353,31.5201,30.7009
+Sequential,Prefill,136.6426,82.9371,82.9371
+Sequential,Decode,2774.6560,924.8854,616.5902
+Sequential,TOTAL,2947.7685,1039.3541,730.2359
+Conditional (p=60%),MIPS search,21.8877,18.9209,18.4264
+Conditional (p=60%),HDD retrieval,0.0000,0.0000,0.0000
+Conditional (p=60%),Prefill,107.1514,63.5531,63.5531
+Conditional (p=60%),Decode,2175.6160,725.2054,483.4702
+Conditional (p=60%),TOTAL,2304.6551,807.6794,565.4498
+Branching (B=3),MIPS search,0.0404,0.0135,0.0090
+Branching (B=3),HDD retrieval,109.3059,94.5603,92.1027
+Branching (B=3),Prefill,284.0986,179.8570,179.8570
+Branching (B=3),Decode,5769.8559,1923.2854,1282.1903
+Branching (B=3),TOTAL,6163.3008,2197.7162,1554.1589
+Loop (R=3),MIPS search,0.1039,0.0346,0.0231
+Loop (R=3),HDD retrieval,109.3059,94.5603,92.1027
+Loop (R=3),Prefill,651.3869,407.5177,407.5177
+Loop (R=3),Decode,8321.8491,2773.9497,1849.2997
+Loop (R=3),TOTAL,9082.6458,3276.0623,2348.9432
